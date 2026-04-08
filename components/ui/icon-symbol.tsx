@@ -5,7 +5,10 @@ import { SymbolWeight, SymbolViewProps } from 'expo-symbols';
 import { ComponentProps } from 'react';
 import { OpaqueColorValue, type StyleProp, type TextStyle } from 'react-native';
 
-type IconMapping = Record<SymbolViewProps['name'], ComponentProps<typeof MaterialIcons>['name']>;
+type IconMapping = Record<
+  SymbolViewProps['name'],
+  ComponentProps<typeof MaterialIcons>['name']
+>;
 type IconSymbolName = keyof typeof MAPPING;
 
 /**
@@ -14,10 +17,35 @@ type IconSymbolName = keyof typeof MAPPING;
  * - see SF Symbols in the [SF Symbols](https://developer.apple.com/sf-symbols/) app.
  */
 const MAPPING = {
+  // Tab icons
   'house.fill': 'home',
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  map: 'map',
+  cart: 'shopping-cart',
+  'person.crop.circle': 'person',
+  'doc.text': 'description',
+
+  // Header / search
+  magnifyingglass: 'search',
+
+  // Categories
+  bicycle: 'pedal-bike',
+  bolt: 'bolt',
+  'mountain.2': 'terrain',
+  'building.2': 'location-city',
+  'bolt.badge.a': 'electric-bike',
+
+  // Quick actions
+  'wrench.and.screwdriver': 'build',
+  backpack: 'backpack',
+  tag: 'local-offer',
+  'mappin.and.ellipse': 'location-pin',
+
+  // Misc
+  heart: 'favorite-border',
+  'heart.fill': 'favorite',
 } as IconMapping;
 
 /**
